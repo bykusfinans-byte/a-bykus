@@ -1,14 +1,14 @@
 {
-  "nakit": 80805,
+  "nakit": 73750,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "THYAO": {
       "adet": 20,
       "maliyet": 318.5
     },
-    "TOASO": {
-      "adet": 50,
-      "maliyet": 256.5
+    "CWENE": {
+      "adet": 1000,
+      "maliyet": 19.88
     }
   },
   "islemler": [
@@ -21,12 +21,12 @@
       "tutar": 6370
     },
     {
-      "tarih": "2026-12-01T07:58:39.362Z",
-      "hisse": "TOASO",
+      "tarih": "2026-12-01T07:59:09.911Z",
+      "hisse": "CWENE",
       "tip": "AL",
-      "adet": 50,
-      "fiyat": 256.5,
-      "tutar": 12825
+      "adet": 1000,
+      "fiyat": 19.88,
+      "tutar": 19880
     }
   ]
 }
