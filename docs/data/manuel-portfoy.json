@@ -1,6 +1,20 @@
 {
-  "nakit": 100000,
+  "nakit": 93630,
   "baslangic_sermaye": 100000,
-  "pozisyonlar": {},
-  "islemler": []
+  "pozisyonlar": {
+    "THYAO": {
+      "adet": 20,
+      "maliyet": 318.5
+    }
+  },
+  "islemler": [
+    {
+      "tarih": "2026-12-01T07:57:53.618Z",
+      "hisse": "THYAO",
+      "tip": "AL",
+      "adet": 20,
+      "fiyat": 318.5,
+      "tutar": 6370
+    }
+  ]
 }
