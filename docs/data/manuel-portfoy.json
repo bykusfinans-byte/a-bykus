@@ -1,6 +1,32 @@
 {
-  "nakit": 100000,
+  "nakit": 73750,
   "baslangic_sermaye": 100000,
-  "pozisyonlar": {},
-  "islemler": []
+  "pozisyonlar": {
+    "THYAO": {
+      "adet": 20,
+      "maliyet": 318.5
+    },
+    "CWENE": {
+      "adet": 1000,
+      "maliyet": 19.88
+    }
+  },
+  "islemler": [
+    {
+      "tarih": "2026-12-01T07:57:53.618Z",
+      "hisse": "THYAO",
+      "tip": "AL",
+      "adet": 20,
+      "fiyat": 318.5,
+      "tutar": 6370
+    },
+    {
+      "tarih": "2026-12-01T08:01:03.038Z",
+      "hisse": "CWENE",
+      "tip": "AL",
+      "adet": 1000,
+      "fiyat": 19.88,
+      "tutar": 19880
+    }
+  ]
 }
