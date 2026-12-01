@@ -683,6 +683,8 @@
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (73.2, eşik: 70)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-01T07:55:18+00:00"
+  "bekleyen": {
+    "BIMAS": "AL"
+  },
+  "guncelleme": "2026-12-01T08:02:08+00:00"
 }
