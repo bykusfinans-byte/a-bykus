@@ -1,10 +1,14 @@
 {
-  "nakit": 93630,
+  "nakit": 80805,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "THYAO": {
       "adet": 20,
       "maliyet": 318.5
+    },
+    "TOASO": {
+      "adet": 50,
+      "maliyet": 256.5
     }
   },
   "islemler": [
@@ -15,6 +19,14 @@
       "adet": 20,
       "fiyat": 318.5,
       "tutar": 6370
+    },
+    {
+      "tarih": "2026-12-01T07:58:39.362Z",
+      "hisse": "TOASO",
+      "tip": "AL",
+      "adet": 50,
+      "fiyat": 256.5,
+      "tutar": 12825
     }
   ]
 }
