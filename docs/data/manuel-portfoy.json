@@ -2,22 +2,5 @@
   "nakit": 100000,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {},
-  "islemler": [
-    {
-      "tarih": "2026-12-01T07:57:53.618Z",
-      "hisse": "THYAO",
-      "tip": "AL",
-      "adet": 20,
-      "fiyat": 318.5,
-      "tutar": 6370
-    },
-    {
-      "tarih": "2026-12-01T08:00:21.326Z",
-      "hisse": "THYAO",
-      "tip": "SAT",
-      "adet": 20,
-      "fiyat": 318.5,
-      "tutar": 6370
-    }
-  ]
+  "islemler": []
 }
