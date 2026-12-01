@@ -22,7 +22,7 @@
       "adet": 642,
       "maliyet": 18.06,
       "tarih": "2026-11-24T02:16:37+00:00",
-      "stop_takip": 16.52,
+      "stop_takip": 18.06,
       "hedef_takip": 21.14,
       "hedef1_takip": 19.6
     },
@@ -684,5 +684,5 @@
     }
   ],
   "bekleyen": {},
-  "guncelleme": "2026-12-01T06:48:45+00:00"
+  "guncelleme": "2026-12-01T07:55:18+00:00"
 }
