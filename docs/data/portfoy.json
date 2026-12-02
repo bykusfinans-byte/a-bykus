@@ -1,5 +1,5 @@
 {
-  "nakit": 23184.01,
+  "nakit": 77.01,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "TOASO": {
@@ -49,6 +49,22 @@
       "stop_takip": 68.02,
       "hedef_takip": 78.5,
       "hedef1_takip": 75.01
+    },
+    "ASELS": {
+      "adet": 34,
+      "maliyet": 338.5,
+      "tarih": "2026-12-02T08:58:44+00:00",
+      "stop_takip": 320.7,
+      "hedef_takip": 374.1,
+      "hedef1_takip": 356.3
+    },
+    "KCHOL": {
+      "adet": 60,
+      "maliyet": 193.3,
+      "tarih": "2026-12-02T08:58:44+00:00",
+      "stop_takip": 186.08,
+      "hedef_takip": 207.74,
+      "hedef1_takip": 200.52
     }
   },
   "islemler": [
@@ -681,11 +697,29 @@
       "fiyat": 71.52,
       "tutar": 11586.24,
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (73.2, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-02T08:58:44+00:00",
+      "hisse": "ASELS",
+      "tip": "AL",
+      "adet": 34,
+      "fiyat": 338.5,
+      "tutar": 11509.0,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (73.62, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-02T08:58:44+00:00",
+      "hisse": "KCHOL",
+      "tip": "AL",
+      "adet": 60,
+      "fiyat": 193.3,
+      "tutar": 11598.0,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (71.62, eşik: 70)"
     }
   ],
   "bekleyen": {
-    "ASELS": "AL",
-    "KCHOL": "AL"
+    "CIMSA": "AL",
+    "BIMAS": "AL"
   },
-  "guncelleme": "2026-12-02T08:36:03+00:00"
+  "guncelleme": "2026-12-02T08:58:31+00:00"
 }
