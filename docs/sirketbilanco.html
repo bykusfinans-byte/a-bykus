@@ -46,13 +46,13 @@ function num(s){s=(s??'').trim();if(!s)return null;
  const p=s.endsWith('%');let x=p?s.slice(0,-1):s;
  if(x.includes(','))x=x.replace(/\./g,'').replace(',','.');else if((x.match(/\./g)||[]).length>1)x=x.replace(/\./g,'');
  const v=parseFloat(x);return isNaN(v)?s:(p?v/100:v)}
-function ratios(rows){const cols=[{label:'Şirket'},...IDX.map(i=>({label:L[i]}))];const out=[],groups={};let sec='';
+function ratios(rows){const cols=IDX.map(i=>({label:L[i]}));const out=[],groups={};let sec='';
  for(const r of rows.slice(4)){const a=(r[0]||'').trim();if(!a)continue;
   const v=IDX.map(i=>{const x=r[i];if(i==3)return (r[4]||'').trim()?'BIST 30':(x||'').trim()?'BIST 100':null;
    if(i==5)return (x||'').trim()?'✓':null;return num(x)});
-  if(!(r[1]||'').trim()){sec=a;groups[a]=[a,...v];continue}
-  out.push({s:sec,v:[a,...v]})}
- return{cols,rows:out,groups,pct:[9],note:'USD/TL '+(rows[3]?.[0]||'')+' · '+(rows[1]?.[0]||'')}}
+  if(!(r[1]||'').trim()){sec=a;groups[a]=['Sektör',...v.slice(1)];continue}
+  out.push({s:sec,n:a,v})}
+ return{cols,rows:out,groups,pct:[8],note:'USD/TL '+(rows[3]?.[0]||'')+' · '+(rows[1]?.[0]||'')}}
 function plain(rows){const cols=rows[0].filter(x=>x).map((x,i)=>({label:x}));
  return{cols,rows:rows.slice(1).filter(r=>(r[0]||'').trim()).map(r=>({s:'',v:cols.map((_,i)=>i?num(r[i]):r[0].trim())})),groups:{},pct:[],note:''}}
 const fmt=(v,pct)=>typeof v==='number'?(pct?(v*100).toLocaleString('tr-TR',{maximumFractionDigits:0})+'%':v.toLocaleString('tr-TR',{maximumFractionDigits:2})):(v??'');
@@ -66,7 +66,7 @@ function init(){const s=D.sheets[si];tabs();$('note').textContent=s.note;
 function sortBy(i){sd=sc==i?-sd:1;sc=i;init()}
 function cell(v,i,s){const c=typeof v==='number'?(v<0?' class="neg"':''):(v&&i>0&&v!=='✓'?' class="txt"':'');return `<td${c}>${fmt(v,s.pct.includes(i))}</td>`}
 function render(){const s=D.sheets[si],q=$('q').value.toLowerCase().trim(),sec=$('sec').value;
- let rows=s.rows.filter(r=>(!sec||r.s==sec)&&(!q||r.v.slice(0,2).join(' ').toLowerCase().includes(q)));
+ let rows=s.rows.filter(r=>(!sec||r.s==sec)&&(!q||((r.n||'')+' '+r.v.slice(0,2).join(' ')).toLowerCase().includes(q)));
  if(sc>=0)rows=[...rows].sort((a,b)=>{const x=a.v[sc],y=b.v[sc],nx=typeof x==='number',ny=typeof y==='number';
   if(nx&&ny)return(x-y)*sd;if(nx)return -1;if(ny)return 1;return String(x??'').localeCompare(String(y??''),'tr')*sd});
  let html=sec&&s.groups[sec]?'<tr class="g">'+s.groups[sec].map((v,i)=>cell(v,i,s)).join('')+'</tr>':'';
