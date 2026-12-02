@@ -38,7 +38,7 @@
       "adet": 35,
       "maliyet": 330.75,
       "tarih": "2026-11-27T19:56:30+00:00",
-      "stop_takip": 313.3,
+      "stop_takip": 330.75,
       "hedef_takip": 365.65,
       "hedef1_takip": 348.2
     },
@@ -684,7 +684,8 @@
     }
   ],
   "bekleyen": {
-    "BIMAS": "AL"
+    "ASELS": "AL",
+    "KCHOL": "AL"
   },
-  "guncelleme": "2026-12-01T08:02:08+00:00"
+  "guncelleme": "2026-12-02T08:36:03+00:00"
 }
