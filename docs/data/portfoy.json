@@ -1,5 +1,5 @@
 {
-  "nakit": 77.01,
+  "nakit": 11459.65,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "TOASO": {
@@ -9,14 +9,6 @@
       "stop_takip": 239.9,
       "hedef_takip": 269.12,
       "hedef1_takip": 254.51
-    },
-    "AKSA": {
-      "adet": 1082,
-      "maliyet": 10.63,
-      "tarih": "2026-11-20T22:15:55+00:00",
-      "stop_takip": 10.63,
-      "hedef_takip": 11.62,
-      "hedef1_takip": 11.12
     },
     "CWENE": {
       "adet": 642,
@@ -715,11 +707,17 @@
       "fiyat": 193.3,
       "tutar": 11598.0,
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (71.62, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-03T06:43:07+00:00",
+      "hisse": "AKSA",
+      "tip": "SAT",
+      "adet": 1082,
+      "fiyat": 10.52,
+      "tutar": 11382.64,
+      "gerekce": "Stop-Loss (10.63)"
     }
   ],
-  "bekleyen": {
-    "CIMSA": "AL",
-    "BIMAS": "AL"
-  },
-  "guncelleme": "2026-12-02T13:07:56+00:00"
+  "bekleyen": {},
+  "guncelleme": "2026-12-03T06:42:54+00:00"
 }
