@@ -1,15 +1,7 @@
 {
-  "nakit": 11459.65,
+  "nakit": 17923.45,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
-    "TOASO": {
-      "adet": 27,
-      "maliyet": 239.9,
-      "tarih": "2026-11-10T21:20:39+00:00",
-      "stop_takip": 239.9,
-      "hedef_takip": 269.12,
-      "hedef1_takip": 254.51
-    },
     "CWENE": {
       "adet": 642,
       "maliyet": 18.06,
@@ -22,7 +14,7 @@
       "adet": 2,
       "maliyet": 5898.36,
       "tarih": "2026-11-26T07:57:04+00:00",
-      "stop_takip": 5714.88,
+      "stop_takip": 5898.36,
       "hedef_takip": 6265.32,
       "hedef1_takip": 6081.84
     },
@@ -38,7 +30,7 @@
       "adet": 162,
       "maliyet": 71.52,
       "tarih": "2026-12-01T06:48:58+00:00",
-      "stop_takip": 68.02,
+      "stop_takip": 71.52,
       "hedef_takip": 78.5,
       "hedef1_takip": 75.01
     },
@@ -716,8 +708,17 @@
       "fiyat": 10.52,
       "tutar": 11382.64,
       "gerekce": "Stop-Loss (10.63)"
+    },
+    {
+      "tarih": "2026-12-03T13:20:41+00:00",
+      "hisse": "TOASO",
+      "tip": "SAT",
+      "adet": 27,
+      "fiyat": 239.4,
+      "tutar": 6463.8,
+      "gerekce": "Stop-Loss (239.9)"
     }
   ],
   "bekleyen": {},
-  "guncelleme": "2026-12-03T06:42:54+00:00"
+  "guncelleme": "2026-12-03T13:20:24+00:00"
 }
