@@ -1,5 +1,5 @@
 {
-  "nakit": 17923.45,
+  "nakit": 29394.7,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "CWENE": {
@@ -17,14 +17,6 @@
       "stop_takip": 5898.36,
       "hedef_takip": 6265.32,
       "hedef1_takip": 6081.84
-    },
-    "TUPRS": {
-      "adet": 35,
-      "maliyet": 330.75,
-      "tarih": "2026-11-27T19:56:30+00:00",
-      "stop_takip": 330.75,
-      "hedef_takip": 365.65,
-      "hedef1_takip": 348.2
     },
     "GUMUS": {
       "adet": 162,
@@ -717,8 +709,19 @@
       "fiyat": 239.4,
       "tutar": 6463.8,
       "gerekce": "Stop-Loss (239.9)"
+    },
+    {
+      "tarih": "2026-12-03T17:20:37+00:00",
+      "hisse": "TUPRS",
+      "tip": "SAT",
+      "adet": 35,
+      "fiyat": 327.75,
+      "tutar": 11471.25,
+      "gerekce": "Stop-Loss (330.75)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-03T13:20:24+00:00"
+  "bekleyen": {
+    "TUPRS": "AL"
+  },
+  "guncelleme": "2026-12-03T17:20:22+00:00"
 }
