@@ -1,5 +1,5 @@
 {
-  "nakit": 30752.65,
+  "nakit": 311.92,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "CWENE": {
@@ -41,6 +41,30 @@
       "stop_takip": 310.0,
       "hedef_takip": 363.25,
       "hedef1_takip": 345.5
+    },
+    "GUMUS": {
+      "adet": 134,
+      "maliyet": 76.17,
+      "tarih": "2026-12-04T22:33:53+00:00",
+      "stop_takip": 72.43,
+      "hedef_takip": 83.66,
+      "hedef1_takip": 79.91
+    },
+    "TOASO": {
+      "adet": 41,
+      "maliyet": 248.7,
+      "tarih": "2026-12-04T22:33:53+00:00",
+      "stop_takip": 234.35,
+      "hedef_takip": 277.4,
+      "hedef1_takip": 263.05
+    },
+    "BIMAS": {
+      "adet": 27,
+      "maliyet": 371.75,
+      "tarih": "2026-12-04T22:33:53+00:00",
+      "stop_takip": 357.64,
+      "hedef_takip": 399.96,
+      "hedef1_takip": 385.86
     }
   },
   "islemler": [
@@ -736,12 +760,35 @@
       "fiyat": 327.75,
       "tutar": 10160.25,
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (74.88, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-04T22:33:53+00:00",
+      "hisse": "GUMUS",
+      "tip": "AL",
+      "adet": 134,
+      "fiyat": 76.17,
+      "tutar": 10206.78,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (90.88, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-04T22:33:53+00:00",
+      "hisse": "TOASO",
+      "tip": "AL",
+      "adet": 41,
+      "fiyat": 248.7,
+      "tutar": 10196.7,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (73.0, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-04T22:33:53+00:00",
+      "hisse": "BIMAS",
+      "tip": "AL",
+      "adet": 27,
+      "fiyat": 371.75,
+      "tutar": 10037.25,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (72.38, eşik: 70)"
     }
   ],
-  "bekleyen": {
-    "GUMUS": "AL",
-    "TOASO": "AL",
-    "BIMAS": "AL"
-  },
-  "guncelleme": "2026-12-04T19:42:28+00:00"
+  "bekleyen": {},
+  "guncelleme": "2026-12-04T22:33:39+00:00"
 }
