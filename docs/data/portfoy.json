@@ -1,5 +1,5 @@
 {
-  "nakit": 29394.7,
+  "nakit": 30752.65,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "CWENE": {
@@ -18,14 +18,6 @@
       "hedef_takip": 6265.32,
       "hedef1_takip": 6081.84
     },
-    "GUMUS": {
-      "adet": 162,
-      "maliyet": 71.52,
-      "tarih": "2026-12-01T06:48:58+00:00",
-      "stop_takip": 71.52,
-      "hedef_takip": 78.5,
-      "hedef1_takip": 75.01
-    },
     "ASELS": {
       "adet": 34,
       "maliyet": 338.5,
@@ -41,6 +33,14 @@
       "stop_takip": 186.08,
       "hedef_takip": 207.74,
       "hedef1_takip": 200.52
+    },
+    "TUPRS": {
+      "adet": 31,
+      "maliyet": 327.75,
+      "tarih": "2026-12-04T06:42:52+00:00",
+      "stop_takip": 310.0,
+      "hedef_takip": 363.25,
+      "hedef1_takip": 345.5
     }
   },
   "islemler": [
@@ -718,10 +718,26 @@
       "fiyat": 327.75,
       "tutar": 11471.25,
       "gerekce": "Stop-Loss (330.75)"
+    },
+    {
+      "tarih": "2026-12-04T06:42:52+00:00",
+      "hisse": "GUMUS",
+      "tip": "SAT",
+      "adet": 162,
+      "fiyat": 71.1,
+      "tutar": 11518.2,
+      "gerekce": "Stop-Loss (71.52)"
+    },
+    {
+      "tarih": "2026-12-04T06:42:52+00:00",
+      "hisse": "TUPRS",
+      "tip": "AL",
+      "adet": 31,
+      "fiyat": 327.75,
+      "tutar": 10160.25,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (74.88, eşik: 70)"
     }
   ],
-  "bekleyen": {
-    "TUPRS": "AL"
-  },
-  "guncelleme": "2026-12-03T17:20:22+00:00"
+  "bekleyen": {},
+  "guncelleme": "2026-12-04T06:42:39+00:00"
 }
