@@ -1,15 +1,7 @@
 {
-  "nakit": 311.92,
+  "nakit": 22418.74,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
-    "CWENE": {
-      "adet": 642,
-      "maliyet": 18.06,
-      "tarih": "2026-11-24T02:16:37+00:00",
-      "stop_takip": 18.06,
-      "hedef_takip": 21.14,
-      "hedef1_takip": 19.6
-    },
     "ALTIN": {
       "adet": 2,
       "maliyet": 5898.36,
@@ -25,14 +17,6 @@
       "stop_takip": 320.7,
       "hedef_takip": 374.1,
       "hedef1_takip": 356.3
-    },
-    "KCHOL": {
-      "adet": 60,
-      "maliyet": 193.3,
-      "tarih": "2026-12-02T08:58:44+00:00",
-      "stop_takip": 186.08,
-      "hedef_takip": 207.74,
-      "hedef1_takip": 200.52
     },
     "TUPRS": {
       "adet": 31,
@@ -787,8 +771,26 @@
       "fiyat": 371.75,
       "tutar": 10037.25,
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (72.38, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-08T00:30:41+00:00",
+      "hisse": "CWENE",
+      "tip": "SAT",
+      "adet": 642,
+      "fiyat": 17.21,
+      "tutar": 11048.82,
+      "gerekce": "Stop-Loss (18.06)"
+    },
+    {
+      "tarih": "2026-12-08T00:30:41+00:00",
+      "hisse": "KCHOL",
+      "tip": "SAT",
+      "adet": 60,
+      "fiyat": 184.3,
+      "tutar": 11058.0,
+      "gerekce": "Stop-Loss (186.08)"
     }
   ],
   "bekleyen": {},
-  "guncelleme": "2026-12-04T22:33:39+00:00"
+  "guncelleme": "2026-12-08T00:30:25+00:00"
 }
