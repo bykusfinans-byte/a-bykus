@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T04:27:33+00:00",
+  "guncelleme": "2026-12-08T06:54:38+00:00",
   "hisseler": [
     {
       "Hisse": "TOASO",
@@ -405,7 +405,7 @@
       "Risk": 90,
       "AISkor": 36.38,
       "Karar": "🔴 SAT",
-      "RSI": 18.35,
+      "RSI": 18.34,
       "MACD": -1.17,
       "ADX": 45.24,
       "ATR": 0.73,
@@ -478,7 +478,7 @@
       "Risk/Odul": 2.0
     }
   ],
-  "onceki_guncelleme": "2026-12-08T00:30:25+00:00",
+  "onceki_guncelleme": "2026-12-08T04:27:33+00:00",
   "onceki_hisseler": [
     {
       "Hisse": "TOASO",
@@ -884,7 +884,7 @@
       "Risk": 90,
       "AISkor": 36.38,
       "Karar": "🔴 SAT",
-      "RSI": 18.34,
+      "RSI": 18.35,
       "MACD": -1.17,
       "ADX": 45.24,
       "ATR": 0.73,
