@@ -791,6 +791,9 @@
       "gerekce": "Stop-Loss (186.08)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-08T06:54:38+00:00"
+  "bekleyen": {
+    "CIMSA": "AL",
+    "TURSG": "AL"
+  },
+  "guncelleme": "2026-12-08T22:22:40+00:00"
 }
