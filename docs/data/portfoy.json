@@ -1,5 +1,5 @@
 {
-  "nakit": 22418.74,
+  "nakit": 0.38,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "ALTIN": {
@@ -49,6 +49,22 @@
       "stop_takip": 357.64,
       "hedef_takip": 399.96,
       "hedef1_takip": 385.86
+    },
+    "CIMSA": {
+      "adet": 290,
+      "maliyet": 38.54,
+      "tarih": "2026-12-09T01:20:29+00:00",
+      "stop_takip": 37.06,
+      "hedef_takip": 41.5,
+      "hedef1_takip": 40.02
+    },
+    "TURSG": {
+      "adet": 4133,
+      "maliyet": 2.72,
+      "tarih": "2026-12-09T01:20:29+00:00",
+      "stop_takip": 2.54,
+      "hedef_takip": 3.08,
+      "hedef1_takip": 2.9
     }
   },
   "islemler": [
@@ -789,11 +805,28 @@
       "fiyat": 184.3,
       "tutar": 11058.0,
       "gerekce": "Stop-Loss (186.08)"
+    },
+    {
+      "tarih": "2026-12-09T01:20:29+00:00",
+      "hisse": "CIMSA",
+      "tip": "AL",
+      "adet": 290,
+      "fiyat": 38.54,
+      "tutar": 11176.6,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (72.62, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-09T01:20:29+00:00",
+      "hisse": "TURSG",
+      "tip": "AL",
+      "adet": 4133,
+      "fiyat": 2.72,
+      "tutar": 11241.76,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (72.12, eşik: 70)"
     }
   ],
   "bekleyen": {
-    "CIMSA": "AL",
-    "TURSG": "AL"
+    "GUMUS": "SAT_ZAYIF"
   },
-  "guncelleme": "2026-12-08T22:22:40+00:00"
+  "guncelleme": "2026-12-09T01:20:11+00:00"
 }
