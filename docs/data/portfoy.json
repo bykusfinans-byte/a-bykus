@@ -1,15 +1,7 @@
 {
-  "nakit": 20838.61,
+  "nakit": 22259.44,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
-    "ALTIN": {
-      "adet": 2,
-      "maliyet": 5898.36,
-      "tarih": "2026-11-26T07:57:04+00:00",
-      "stop_takip": 5898.36,
-      "hedef_takip": 6265.32,
-      "hedef1_takip": 6081.84
-    },
     "ASELS": {
       "adet": 34,
       "maliyet": 338.5,
@@ -49,6 +41,14 @@
       "stop_takip": 2.54,
       "hedef_takip": 3.08,
       "hedef1_takip": 2.9
+    },
+    "TOASO": {
+      "adet": 39,
+      "maliyet": 275.75,
+      "tarih": "2026-12-11T07:39:11+00:00",
+      "stop_takip": 260.65,
+      "hedef_takip": 305.94,
+      "hedef1_takip": 290.85
     }
   },
   "islemler": [
@@ -825,11 +825,26 @@
       "fiyat": 278.75,
       "tutar": 11428.75,
       "gerekce": "Hedef fiyata ulaşıldı (277.4)"
+    },
+    {
+      "tarih": "2026-12-11T07:39:11+00:00",
+      "hisse": "ALTIN",
+      "tip": "SAT",
+      "adet": 2,
+      "fiyat": 6087.54,
+      "tutar": 12175.08,
+      "gerekce": "AI Skoru 2 tur üst üste düşük (45.58)"
+    },
+    {
+      "tarih": "2026-12-11T07:39:11+00:00",
+      "hisse": "TOASO",
+      "tip": "AL",
+      "adet": 39,
+      "fiyat": 275.75,
+      "tutar": 10754.25,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (83.0, eşik: 70)"
     }
   ],
-  "bekleyen": {
-    "ALTIN": "SAT_ZAYIF",
-    "TOASO": "AL"
-  },
-  "guncelleme": "2026-12-11T04:22:57+00:00"
+  "bekleyen": {},
+  "guncelleme": "2026-12-11T07:38:58+00:00"
 }
