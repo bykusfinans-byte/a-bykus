@@ -1,5 +1,5 @@
 {
-  "nakit": 0.38,
+  "nakit": 20838.61,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "ALTIN": {
@@ -26,22 +26,6 @@
       "hedef_takip": 363.25,
       "hedef1_takip": 345.5
     },
-    "GUMUS": {
-      "adet": 134,
-      "maliyet": 76.17,
-      "tarih": "2026-12-04T22:33:53+00:00",
-      "stop_takip": 72.43,
-      "hedef_takip": 83.66,
-      "hedef1_takip": 79.91
-    },
-    "TOASO": {
-      "adet": 41,
-      "maliyet": 248.7,
-      "tarih": "2026-12-04T22:33:53+00:00",
-      "stop_takip": 234.35,
-      "hedef_takip": 277.4,
-      "hedef1_takip": 263.05
-    },
     "BIMAS": {
       "adet": 27,
       "maliyet": 371.75,
@@ -54,7 +38,7 @@
       "adet": 290,
       "maliyet": 38.54,
       "tarih": "2026-12-09T01:20:29+00:00",
-      "stop_takip": 37.06,
+      "stop_takip": 38.54,
       "hedef_takip": 41.5,
       "hedef1_takip": 40.02
     },
@@ -823,8 +807,29 @@
       "fiyat": 2.72,
       "tutar": 11241.76,
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (72.12, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-11T04:23:14+00:00",
+      "hisse": "GUMUS",
+      "tip": "SAT",
+      "adet": 134,
+      "fiyat": 70.22,
+      "tutar": 9409.48,
+      "gerekce": "Stop-Loss (72.43)"
+    },
+    {
+      "tarih": "2026-12-11T04:23:14+00:00",
+      "hisse": "TOASO",
+      "tip": "SAT",
+      "adet": 41,
+      "fiyat": 278.75,
+      "tutar": 11428.75,
+      "gerekce": "Hedef fiyata ulaşıldı (277.4)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-10T05:45:46+00:00"
+  "bekleyen": {
+    "ALTIN": "SAT_ZAYIF",
+    "TOASO": "AL"
+  },
+  "guncelleme": "2026-12-11T04:22:57+00:00"
 }
