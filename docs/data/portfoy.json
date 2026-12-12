@@ -1,5 +1,5 @@
 {
-  "nakit": 22259.44,
+  "nakit": 21421.94,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "ASELS": {
@@ -9,14 +9,6 @@
       "stop_takip": 320.7,
       "hedef_takip": 374.1,
       "hedef1_takip": 356.3
-    },
-    "TUPRS": {
-      "adet": 31,
-      "maliyet": 327.75,
-      "tarih": "2026-12-04T06:42:52+00:00",
-      "stop_takip": 310.0,
-      "hedef_takip": 363.25,
-      "hedef1_takip": 345.5
     },
     "BIMAS": {
       "adet": 27,
@@ -49,6 +41,14 @@
       "stop_takip": 260.65,
       "hedef_takip": 305.94,
       "hedef1_takip": 290.85
+    },
+    "THYAO": {
+      "adet": 32,
+      "maliyet": 333.75,
+      "tarih": "2026-12-12T07:44:34+00:00",
+      "stop_takip": 320.95,
+      "hedef_takip": 359.34,
+      "hedef1_takip": 346.55
     }
   },
   "islemler": [
@@ -843,11 +843,26 @@
       "fiyat": 275.75,
       "tutar": 10754.25,
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (83.0, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-12T07:44:34+00:00",
+      "hisse": "TUPRS",
+      "tip": "SAT",
+      "adet": 31,
+      "fiyat": 317.5,
+      "tutar": 9842.5,
+      "gerekce": "AI Skoru 2 tur üst üste düşük (48.12)"
+    },
+    {
+      "tarih": "2026-12-12T07:44:34+00:00",
+      "hisse": "THYAO",
+      "tip": "AL",
+      "adet": 32,
+      "fiyat": 333.75,
+      "tutar": 10680.0,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (75.75, eşik: 70)"
     }
   ],
-  "bekleyen": {
-    "TUPRS": "SAT_ZAYIF",
-    "THYAO": "AL"
-  },
-  "guncelleme": "2026-12-12T04:10:54+00:00"
+  "bekleyen": {},
+  "guncelleme": "2026-12-12T07:44:22+00:00"
 }
