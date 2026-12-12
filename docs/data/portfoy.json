@@ -845,6 +845,9 @@
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (83.0, eşik: 70)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-11T07:38:58+00:00"
+  "bekleyen": {
+    "TUPRS": "SAT_ZAYIF",
+    "THYAO": "AL"
+  },
+  "guncelleme": "2026-12-12T04:10:54+00:00"
 }
