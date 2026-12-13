@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T10:57:53+00:00",
+  "guncelleme": "2026-12-13T11:01:40+00:00",
   "hisseler": [
     {
       "Hisse": "ALTIN",
@@ -58,7 +58,7 @@
       "Risk/Odul": 2.0
     }
   ],
-  "onceki_guncelleme": "2026-12-12T07:44:22+00:00",
+  "onceki_guncelleme": "2026-12-13T10:57:53+00:00",
   "onceki_hisseler": [
     {
       "Hisse": "ALTIN",
@@ -73,13 +73,13 @@
       "AISkor": 58.7,
       "Karar": "★ ZAYIF",
       "RSI": 49.43,
-      "MACD": -9.23,
+      "MACD": -9.26,
       "ADX": 20.45,
       "ATR": 90.25,
-      "EMA9": 6152.14,
-      "EMA21": 6168.85,
-      "SMA50": 6146.16,
-      "SMA200": 6240.47,
+      "EMA9": 6152.09,
+      "EMA21": 6168.83,
+      "SMA50": 6146.19,
+      "SMA200": 6240.49,
       "FiltreGecti": false,
       "Destek": 6015.76,
       "Direnc": 6374.54,
@@ -90,7 +90,7 @@
     },
     {
       "Hisse": "GUMUS",
-      "Fiyat": 72.22,
+      "Fiyat": 71.89,
       "Trend": "★ Çok Zayıf",
       "TrendSkor": 15,
       "Momentum": "★ Çok Zayıf",
@@ -100,20 +100,20 @@
       "Risk": 90,
       "AISkor": 36.98,
       "Karar": "🔴 SAT",
-      "RSI": 46.35,
-      "MACD": -0.68,
+      "RSI": 45.19,
+      "MACD": -0.71,
       "ADX": 14.53,
       "ATR": 1.92,
-      "EMA9": 72.24,
-      "EMA21": 73.04,
+      "EMA9": 72.17,
+      "EMA21": 73.01,
       "SMA50": 73.76,
       "SMA200": 77.33,
       "FiltreGecti": false,
       "Destek": 69.87,
       "Direnc": 77.91,
-      "Stop": 68.39,
-      "Hedef1": 76.06,
-      "Hedef": 79.89,
+      "Stop": 68.05,
+      "Hedef1": 75.73,
+      "Hedef": 79.56,
       "Risk/Odul": 2.0
     }
   ]
