@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T07:44:22+00:00",
+  "guncelleme": "2026-12-13T10:57:53+00:00",
   "hisseler": [
     {
       "Hisse": "TOASO",
@@ -237,11 +237,11 @@
       "Risk": 80,
       "AISkor": 52.0,
       "Karar": "★ ZAYIF",
-      "RSI": 36.23,
+      "RSI": 36.18,
       "MACD": -1.37,
       "ADX": 33.12,
       "ATR": 1.22,
-      "EMA9": 23.93,
+      "EMA9": 23.92,
       "EMA21": 25.13,
       "SMA50": 28.11,
       "SMA200": 40.29,
@@ -272,7 +272,7 @@
       "EMA9": 79.31,
       "EMA21": 82.63,
       "SMA50": 89.3,
-      "SMA200": 96.85,
+      "SMA200": 96.84,
       "FiltreGecti": false,
       "Destek": 75.15,
       "Direnc": 90.5,
@@ -300,7 +300,7 @@
       "EMA9": 328.7,
       "EMA21": 331.8,
       "SMA50": 336.02,
-      "SMA200": 360.57,
+      "SMA200": 360.58,
       "FiltreGecti": false,
       "Destek": 316.0,
       "Direnc": 356.0,
@@ -349,7 +349,7 @@
       "Risk": 90,
       "AISkor": 43.75,
       "Karar": "🔴 SAT",
-      "RSI": 20.48,
+      "RSI": 20.47,
       "MACD": -1.65,
       "ADX": 71.17,
       "ATR": 0.75,
@@ -468,7 +468,7 @@
       "EMA9": 10800.6,
       "EMA21": 10877.55,
       "SMA50": 11192.56,
-      "SMA200": 12622.01,
+      "SMA200": 12622.02,
       "FiltreGecti": false,
       "Destek": 10574.67,
       "Direnc": 11198.34,
@@ -478,7 +478,7 @@
       "Risk/Odul": 2.0
     }
   ],
-  "onceki_guncelleme": "2026-12-12T04:10:54+00:00",
+  "onceki_guncelleme": "2026-12-12T07:44:22+00:00",
   "onceki_hisseler": [
     {
       "Hisse": "TOASO",
