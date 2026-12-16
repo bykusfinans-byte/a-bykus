@@ -863,6 +863,9 @@
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (75.75, eşik: 70)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-16T07:24:16+00:00"
+  "bekleyen": {
+    "ASELS": "SAT_ZAYIF",
+    "TURSG": "SAT_ZAYIF"
+  },
+  "guncelleme": "2026-12-16T19:42:59+00:00"
 }
