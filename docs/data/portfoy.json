@@ -6,7 +6,7 @@
       "adet": 34,
       "maliyet": 338.5,
       "tarih": "2026-12-02T08:58:44+00:00",
-      "stop_takip": 320.7,
+      "stop_takip": 338.5,
       "hedef_takip": 374.1,
       "hedef1_takip": 356.3
     },
@@ -38,7 +38,7 @@
       "adet": 39,
       "maliyet": 275.75,
       "tarih": "2026-12-11T07:39:11+00:00",
-      "stop_takip": 260.65,
+      "stop_takip": 275.75,
       "hedef_takip": 305.94,
       "hedef1_takip": 290.85
     },
@@ -897,6 +897,8 @@
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (75.88, eşik: 70)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-18T19:48:47+00:00"
+  "bekleyen": {
+    "GUMUS": "SAT_ZAYIF"
+  },
+  "guncelleme": "2026-12-21T20:13:31+00:00"
 }
