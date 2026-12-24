@@ -917,6 +917,8 @@
       "gerekce": "Stop-Loss (38.54)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-23T20:45:05+00:00"
+  "bekleyen": {
+    "ALTIN": "AL"
+  },
+  "guncelleme": "2026-12-24T06:45:16+00:00"
 }
