@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T06:45:16+00:00",
+  "guncelleme": "2026-12-24T06:49:38+00:00",
   "hisseler": [
     {
       "Hisse": "TUPRS",
@@ -405,7 +405,7 @@
       "Risk": 90,
       "AISkor": 40.88,
       "Karar": "🔴 SAT",
-      "RSI": 27.59,
+      "RSI": 27.54,
       "MACD": -0.94,
       "ADX": 33.48,
       "ATR": 0.77,
@@ -478,7 +478,7 @@
       "Risk/Odul": 2.0
     }
   ],
-  "onceki_guncelleme": "2026-12-23T20:45:05+00:00",
+  "onceki_guncelleme": "2026-12-24T06:45:16+00:00",
   "onceki_hisseler": [
     {
       "Hisse": "TUPRS",
