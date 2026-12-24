@@ -934,6 +934,9 @@
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (75.67, eşik: 70)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-24T06:49:38+00:00"
+  "bekleyen": {
+    "TCELL": "AL",
+    "YKBNK": "AL"
+  },
+  "guncelleme": "2026-12-24T08:26:47+00:00"
 }
