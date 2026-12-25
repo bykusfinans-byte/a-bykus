@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-25T17:42:40+00:00",
+  "guncelleme": "2026-12-25T20:36:34+00:00",
   "hisseler": [
     {
       "Hisse": "ALTIN",
@@ -14,13 +14,13 @@
       "AISkor": 75.67,
       "Karar": "★★★ AL",
       "RSI": 56.59,
-      "MACD": -11.1,
+      "MACD": -11.08,
       "ADX": 14.18,
       "ATR": 56.98,
-      "EMA9": 6020.66,
-      "EMA21": 6022.84,
+      "EMA9": 6020.7,
+      "EMA21": 6022.85,
       "SMA50": 6061.76,
-      "SMA200": 6148.31,
+      "SMA200": 6148.33,
       "FiltreGecti": false,
       "Destek": 5920.03,
       "Direnc": 6132.51,
@@ -47,7 +47,7 @@
       "ATR": 1.18,
       "EMA9": 69.6,
       "EMA21": 69.67,
-      "SMA50": 70.2,
+      "SMA50": 70.21,
       "SMA200": 74.0,
       "FiltreGecti": false,
       "Destek": 67.49,
@@ -58,7 +58,7 @@
       "Risk/Odul": 2.0
     }
   ],
-  "onceki_guncelleme": "2026-12-25T07:18:13+00:00",
+  "onceki_guncelleme": "2026-12-25T17:42:40+00:00",
   "onceki_hisseler": [
     {
       "Hisse": "ALTIN",
