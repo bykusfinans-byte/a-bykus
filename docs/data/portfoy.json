@@ -1,23 +1,7 @@
 {
-  "nakit": 10694.2,
+  "nakit": 30847.05,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
-    "ASELS": {
-      "adet": 34,
-      "maliyet": 338.5,
-      "tarih": "2026-12-02T08:58:44+00:00",
-      "stop_takip": 338.5,
-      "hedef_takip": 374.1,
-      "hedef1_takip": 356.3
-    },
-    "BIMAS": {
-      "adet": 27,
-      "maliyet": 371.75,
-      "tarih": "2026-12-04T22:33:53+00:00",
-      "stop_takip": 371.75,
-      "hedef_takip": 399.96,
-      "hedef1_takip": 385.86
-    },
     "TOASO": {
       "adet": 39,
       "maliyet": 275.75,
@@ -30,7 +14,7 @@
       "adet": 188,
       "maliyet": 56.9,
       "tarih": "2026-12-17T19:46:44+00:00",
-      "stop_takip": 54.45,
+      "stop_takip": 56.9,
       "hedef_takip": 61.81,
       "hedef1_takip": 59.35
     },
@@ -42,21 +26,21 @@
       "hedef_takip": 382.06,
       "hedef1_takip": 367.4
     },
-    "ALTIN": {
-      "adet": 1,
-      "maliyet": 6070.83,
-      "tarih": "2026-12-24T06:49:49+00:00",
-      "stop_takip": 5956.86,
-      "hedef_takip": 6298.76,
-      "hedef1_takip": 6184.8
-    },
     "YKBNK": {
       "adet": 471,
       "maliyet": 32.9,
       "tarih": "2026-12-24T17:42:45+00:00",
-      "stop_takip": 31.6,
+      "stop_takip": 32.9,
       "hedef_takip": 35.5,
       "hedef1_takip": 34.2
+    },
+    "AKSA": {
+      "adet": 1042,
+      "maliyet": 9.86,
+      "tarih": "2026-12-29T18:49:30+00:00",
+      "stop_takip": 9.45,
+      "hedef_takip": 10.69,
+      "hedef1_takip": 10.27
     }
   },
   "islemler": [
@@ -950,11 +934,51 @@
       "fiyat": 333.25,
       "tutar": 10664.0,
       "gerekce": "AI Skoru 2 tur üst üste düşük (47.12)"
+    },
+    {
+      "tarih": "2026-12-29T18:49:30+00:00",
+      "hisse": "ASELS",
+      "tip": "SAT",
+      "adet": 34,
+      "fiyat": 396.25,
+      "tutar": 13472.5,
+      "gerekce": "Hedef fiyata ulaşıldı (374.1)"
+    },
+    {
+      "tarih": "2026-12-29T18:49:30+00:00",
+      "hisse": "BIMAS",
+      "tip": "SAT",
+      "adet": 27,
+      "fiyat": 408.75,
+      "tutar": 11036.25,
+      "gerekce": "Hedef fiyata ulaşıldı (399.96)"
+    },
+    {
+      "tarih": "2026-12-29T18:49:30+00:00",
+      "hisse": "ALTIN",
+      "tip": "SAT",
+      "adet": 1,
+      "fiyat": 5918.22,
+      "tutar": 5918.22,
+      "gerekce": "Stop-Loss (5956.86)"
+    },
+    {
+      "tarih": "2026-12-29T18:49:30+00:00",
+      "hisse": "AKSA",
+      "tip": "AL",
+      "adet": 1042,
+      "fiyat": 9.86,
+      "tutar": 10274.12,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (70.0, eşik: 70)"
     }
   ],
   "bekleyen": {
-    "GUMUS": "AL",
-    "AKSA": "AL"
+    "BIMAS": "AL",
+    "TURSG": "AL",
+    "ASELS": "AL",
+    "TCELL": "AL",
+    "KCHOL": "AL",
+    "VAKBN": "AL"
   },
-  "guncelleme": "2026-12-29T00:13:29+00:00"
+  "guncelleme": "2026-12-29T18:49:16+00:00"
 }
