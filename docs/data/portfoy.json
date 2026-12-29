@@ -1,5 +1,5 @@
 {
-  "nakit": 30.2,
+  "nakit": 10694.2,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "ASELS": {
@@ -25,14 +25,6 @@
       "stop_takip": 275.75,
       "hedef_takip": 305.94,
       "hedef1_takip": 290.85
-    },
-    "THYAO": {
-      "adet": 32,
-      "maliyet": 333.75,
-      "tarih": "2026-12-12T07:44:34+00:00",
-      "stop_takip": 320.95,
-      "hedef_takip": 359.34,
-      "hedef1_takip": 346.55
     },
     "AKBNK": {
       "adet": 188,
@@ -949,11 +941,20 @@
       "fiyat": 32.9,
       "tutar": 15495.9,
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (74.12, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-29T00:13:46+00:00",
+      "hisse": "THYAO",
+      "tip": "SAT",
+      "adet": 32,
+      "fiyat": 333.25,
+      "tutar": 10664.0,
+      "gerekce": "AI Skoru 2 tur üst üste düşük (47.12)"
     }
   ],
   "bekleyen": {
-    "TURSG": "AL",
-    "THYAO": "SAT_ZAYIF"
+    "GUMUS": "AL",
+    "AKSA": "AL"
   },
-  "guncelleme": "2026-12-28T21:28:59+00:00"
+  "guncelleme": "2026-12-29T00:13:29+00:00"
 }
