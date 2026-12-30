@@ -2,38 +2,42 @@ name: BIST AI Pro Tarama
 
 on:
   schedule:
-    # 4 saatlik mumların kapandığı saatlerin biraz ardından çalışır (TR = UTC+3)
-    # Yahoo Finance'ın veriyi (özellikle kapanış açık artırmasını) işlemesi için pay bırakıldı
-    - cron: "15 11 * * 1-5"   # 14:15 TR (ilk 4 saatlik mum -10:00-14:00- kapanışından 15 dk sonra)
-    - cron: "20 15 * * 1-5"   # 18:20 TR (ikinci 4 saatlik mum -14:00-18:00- kapanışından 20 dk sonra)
-  workflow_dispatch: {}       # "Run workflow" butonuyla elle de tetiklenebilir
+    - cron: "30 6 * * 1-5"
+    - cron: "30 10 * * 1-5"
+    - cron: "0 15 * * 1-5"
+  workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: veri-guncelle
+  cancel-in-progress: false
+
 jobs:
-  tara:
+  tarama:
     runs-on: ubuntu-latest
     steps:
-      - name: Kodu çek
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
-      - name: Python kur
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Bağımlılıkları kur
-        run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt
 
-      - name: Taramayı çalıştır
+      - run: python main.py
         working-directory: src
-        run: python main.py
 
-      - name: Sonuçları commit et
+      - name: Sonuclari kaydet
         run: |
-          git config user.name "bist-ai-pro-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add docs/data/sonuc.json docs/data/emtia.json docs/data/portfoy.json
-          git diff --cached --quiet || git commit -m "Tarama güncellendi: $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add docs/data
+          git diff --cached --quiet && exit 0
+          git commit -m "veri güncelle"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
