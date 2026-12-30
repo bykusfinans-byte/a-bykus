@@ -1,5 +1,5 @@
 {
-  "nakit": 28390,
+  "nakit": 20778,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "TOASO": {
@@ -13,6 +13,10 @@
     "SOKM": {
       "adet": 200,
       "maliyet": 35.7
+    },
+    "CIMSA": {
+      "adet": 200,
+      "maliyet": 38.06
     }
   },
   "islemler": [
@@ -39,6 +43,14 @@
       "adet": 200,
       "fiyat": 35.7,
       "tutar": 7140
+    },
+    {
+      "tarih": "2026-12-30T08:41:46.795Z",
+      "hisse": "CIMSA",
+      "tip": "AL",
+      "adet": 200,
+      "fiyat": 38.06,
+      "tutar": 7612
     }
   ]
 }
