@@ -1,5 +1,5 @@
 {
-  "nakit": 80028,
+  "nakit": 87788,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "CATES": {
@@ -9,10 +9,6 @@
     "SOKM": {
       "adet": 200,
       "maliyet": 35.7
-    },
-    "CIMSA": {
-      "adet": 200,
-      "maliyet": 38.06
     }
   },
   "islemler": [
@@ -55,6 +51,14 @@
       "adet": 200,
       "fiyat": 296.25,
       "tutar": 59250
+    },
+    {
+      "tarih": "2026-12-30T09:11:24.444Z",
+      "hisse": "CIMSA",
+      "tip": "SAT",
+      "adet": 200,
+      "fiyat": 38.8,
+      "tutar": 7760
     }
   ]
 }
