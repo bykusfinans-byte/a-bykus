@@ -1,10 +1,14 @@
 {
-  "nakit": 40250,
+  "nakit": 35530,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "TOASO": {
       "adet": 200,
       "maliyet": 298.75
+    },
+    "CATES": {
+      "adet": 200,
+      "maliyet": 23.6
     }
   },
   "islemler": [
@@ -15,6 +19,14 @@
       "adet": 200,
       "fiyat": 298.75,
       "tutar": 59750
+    },
+    {
+      "tarih": "2026-12-30T08:35:18.308Z",
+      "hisse": "CATES",
+      "tip": "AL",
+      "adet": 200,
+      "fiyat": 23.6,
+      "tutar": 4720
     }
   ]
 }
