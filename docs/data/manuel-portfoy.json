@@ -1,36 +1,6 @@
 {
-  "nakit": 32440,
+  "nakit": 100000,
   "baslangic_sermaye": 100000,
-  "pozisyonlar": {
-    "TUPRS": {
-      "adet": 200,
-      "maliyet": 340.25
-    }
-  },
-  "islemler": [
-    {
-      "tarih": "2026-12-01T07:57:53.618Z",
-      "hisse": "THYAO",
-      "tip": "AL",
-      "adet": 20,
-      "fiyat": 318.5,
-      "tutar": 6370
-    },
-    {
-      "tarih": "2026-12-01T08:01:26.379Z",
-      "hisse": "TUPRS",
-      "tip": "AL",
-      "adet": 200,
-      "fiyat": 340.25,
-      "tutar": 68050
-    },
-    {
-      "tarih": "2026-12-30T08:10:36.893Z",
-      "hisse": "THYAO",
-      "tip": "SAT",
-      "adet": 20,
-      "fiyat": 343,
-      "tutar": 6860
-    }
-  ]
+  "pozisyonlar": {},
+  "islemler": []
 }
