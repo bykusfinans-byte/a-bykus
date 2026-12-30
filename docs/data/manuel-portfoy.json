@@ -1,64 +1,6 @@
 {
-  "nakit": 87788,
+  "nakit": 100000,
   "baslangic_sermaye": 100000,
-  "pozisyonlar": {
-    "CATES": {
-      "adet": 200,
-      "maliyet": 23.6
-    },
-    "SOKM": {
-      "adet": 200,
-      "maliyet": 35.7
-    }
-  },
-  "islemler": [
-    {
-      "tarih": "2026-12-30T08:26:58.568Z",
-      "hisse": "TOASO",
-      "tip": "AL",
-      "adet": 200,
-      "fiyat": 298.75,
-      "tutar": 59750
-    },
-    {
-      "tarih": "2026-12-30T08:35:18.308Z",
-      "hisse": "CATES",
-      "tip": "AL",
-      "adet": 200,
-      "fiyat": 23.6,
-      "tutar": 4720
-    },
-    {
-      "tarih": "2026-12-30T08:38:44.857Z",
-      "hisse": "SOKM",
-      "tip": "AL",
-      "adet": 200,
-      "fiyat": 35.7,
-      "tutar": 7140
-    },
-    {
-      "tarih": "2026-12-30T08:41:46.795Z",
-      "hisse": "CIMSA",
-      "tip": "AL",
-      "adet": 200,
-      "fiyat": 38.06,
-      "tutar": 7612
-    },
-    {
-      "tarih": "2026-12-30T09:11:17.609Z",
-      "hisse": "TOASO",
-      "tip": "SAT",
-      "adet": 200,
-      "fiyat": 296.25,
-      "tutar": 59250
-    },
-    {
-      "tarih": "2026-12-30T09:11:24.444Z",
-      "hisse": "CIMSA",
-      "tip": "SAT",
-      "adet": 200,
-      "fiyat": 38.8,
-      "tutar": 7760
-    }
-  ]
+  "pozisyonlar": {},
+  "islemler": []
 }
