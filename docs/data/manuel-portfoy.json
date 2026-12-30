@@ -1,11 +1,7 @@
 {
-  "nakit": 25580,
+  "nakit": 32440,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
-    "THYAO": {
-      "adet": 20,
-      "maliyet": 318.5
-    },
     "TUPRS": {
       "adet": 200,
       "maliyet": 340.25
@@ -27,6 +23,14 @@
       "adet": 200,
       "fiyat": 340.25,
       "tutar": 68050
+    },
+    {
+      "tarih": "2026-12-30T08:10:36.893Z",
+      "hisse": "THYAO",
+      "tip": "SAT",
+      "adet": 20,
+      "fiyat": 343,
+      "tutar": 6860
     }
   ]
 }
