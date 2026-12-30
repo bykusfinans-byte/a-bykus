@@ -1,11 +1,7 @@
 {
-  "nakit": 20778,
+  "nakit": 80028,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
-    "TOASO": {
-      "adet": 200,
-      "maliyet": 298.75
-    },
     "CATES": {
       "adet": 200,
       "maliyet": 23.6
@@ -51,6 +47,14 @@
       "adet": 200,
       "fiyat": 38.06,
       "tutar": 7612
+    },
+    {
+      "tarih": "2026-12-30T09:11:17.609Z",
+      "hisse": "TOASO",
+      "tip": "SAT",
+      "adet": 200,
+      "fiyat": 296.25,
+      "tutar": 59250
     }
   ]
 }
