@@ -1,6 +1,20 @@
 {
-  "nakit": 100000,
+  "nakit": 40250,
   "baslangic_sermaye": 100000,
-  "pozisyonlar": {},
-  "islemler": []
+  "pozisyonlar": {
+    "TOASO": {
+      "adet": 200,
+      "maliyet": 298.75
+    }
+  },
+  "islemler": [
+    {
+      "tarih": "2026-12-30T08:26:58.568Z",
+      "hisse": "TOASO",
+      "tip": "AL",
+      "adet": 200,
+      "fiyat": 298.75,
+      "tutar": 59750
+    }
+  ]
 }
