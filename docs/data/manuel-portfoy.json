@@ -1,5 +1,5 @@
 {
-  "nakit": 35530,
+  "nakit": 28390,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "TOASO": {
@@ -9,6 +9,10 @@
     "CATES": {
       "adet": 200,
       "maliyet": 23.6
+    },
+    "SOKM": {
+      "adet": 200,
+      "maliyet": 35.7
     }
   },
   "islemler": [
@@ -27,6 +31,14 @@
       "adet": 200,
       "fiyat": 23.6,
       "tutar": 4720
+    },
+    {
+      "tarih": "2026-12-30T08:38:44.857Z",
+      "hisse": "SOKM",
+      "tip": "AL",
+      "adet": 200,
+      "fiyat": 35.7,
+      "tutar": 7140
     }
   ]
 }
