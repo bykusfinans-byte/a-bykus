@@ -534,6 +534,30 @@ function varsayilanManuelVeri() {
 async function manuelYukle(zorlaYenile) {
   if (manuelVeri && !zorlaYenile) return manuelVeri;
 
+  // Alım/satımdan önce token yoksa iste; aksi halde eski veri okunur
+  const token = tokenGetir() || (zorlaYenile ? await tokenIste() : "");
+
+  if (token) {
+    const url = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${MANUEL_DOSYA_YOLU}?ref=${GITHUB_BRANCH}`;
+    const res = await fetch(url, {
+      cache: "no-store",
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+    });
+    if (res.ok) {
+      const dosya = await res.json();
+      manuelSha = dosya.sha;
+      manuelVeri = JSON.parse(decodeURIComponent(escape(atob(dosya.content.replace(/\n/g, "")))));
+      return manuelVeri;
+    }
+    if (res.status === 401) localStorage.removeItem(TOKEN_ANAHTARI);
+  }
+
+  // Güncel veri okunamadıysa işlem yapma (eski veriyle üzerine yazmasın)
+  if (zorlaYenile) {
+    alert("Güncel portföy okunamadı, işlem yapılmadı. Token'ı kontrol edin.");
+    throw new Error("Güncel portföy okunamadı");
+  }
+
   try {
     const res = await fetch("data/manuel-portfoy.json?_=" + Date.now());
     manuelVeri = res.ok ? await res.json() : varsayilanManuelVeri();
