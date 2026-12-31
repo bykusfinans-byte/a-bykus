@@ -1,5 +1,5 @@
 {
-  "nakit": 11995.17,
+  "nakit": 21.81,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
     "AKBNK": {
@@ -57,6 +57,14 @@
       "stop_takip": 380.29,
       "hedef_takip": 428.18,
       "hedef1_takip": 412.21
+    },
+    "GUMUS": {
+      "adet": 168,
+      "maliyet": 71.27,
+      "tarih": "2026-12-31T18:00:33+00:00",
+      "stop_takip": 68.64,
+      "hedef_takip": 76.54,
+      "hedef1_takip": 73.91
     }
   },
   "islemler": [
@@ -1022,17 +1030,20 @@
       "fiyat": 307.25,
       "tutar": 11982.75,
       "gerekce": "Hedef fiyata ulaşıldı (305.94)"
+    },
+    {
+      "tarih": "2026-12-31T18:00:33+00:00",
+      "hisse": "GUMUS",
+      "tip": "AL",
+      "adet": 168,
+      "fiyat": 71.27,
+      "tutar": 11973.36,
+      "gerekce": "AI Skoru 2 tur üst üste >= eşik (84.07, eşik: 70)"
     }
   ],
   "bekleyen": {
-    "GUMUS": "AL",
-    "TOASO": "AL",
-    "KCHOL": "AL",
-    "VAKBN": "AL",
-    "TCELL": "AL",
-    "CATES": "AL",
-    "CWENE": "AL",
-    "CIMSA": "AL"
+    "THYAO": "AL",
+    "SOKM": "AL"
   },
-  "guncelleme": "2026-12-31T14:49:55+00:00"
+  "guncelleme": "2026-12-31T18:00:19+00:00"
 }
