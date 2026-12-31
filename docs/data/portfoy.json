@@ -1,15 +1,7 @@
 {
-  "nakit": 12.42,
+  "nakit": 11995.17,
   "baslangic_sermaye": 100000,
   "pozisyonlar": {
-    "TOASO": {
-      "adet": 39,
-      "maliyet": 275.75,
-      "tarih": "2026-12-11T07:39:11+00:00",
-      "stop_takip": 275.75,
-      "hedef_takip": 305.94,
-      "hedef1_takip": 290.85
-    },
     "AKBNK": {
       "adet": 188,
       "maliyet": 56.9,
@@ -22,7 +14,7 @@
       "adet": 29,
       "maliyet": 352.75,
       "tarih": "2026-12-22T17:58:03+00:00",
-      "stop_takip": 338.1,
+      "stop_takip": 352.75,
       "hedef_takip": 382.06,
       "hedef1_takip": 367.4
     },
@@ -1021,8 +1013,26 @@
       "fiyat": 396.25,
       "tutar": 10302.5,
       "gerekce": "AI Skoru 2 tur üst üste >= eşik (82.75, eşik: 70)"
+    },
+    {
+      "tarih": "2026-12-31T14:50:07+00:00",
+      "hisse": "TOASO",
+      "tip": "SAT",
+      "adet": 39,
+      "fiyat": 307.25,
+      "tutar": 11982.75,
+      "gerekce": "Hedef fiyata ulaşıldı (305.94)"
     }
   ],
-  "bekleyen": {},
-  "guncelleme": "2026-12-30T22:49:40+00:00"
+  "bekleyen": {
+    "GUMUS": "AL",
+    "TOASO": "AL",
+    "KCHOL": "AL",
+    "VAKBN": "AL",
+    "TCELL": "AL",
+    "CATES": "AL",
+    "CWENE": "AL",
+    "CIMSA": "AL"
+  },
+  "guncelleme": "2026-12-31T14:49:55+00:00"
 }
