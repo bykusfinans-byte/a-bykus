@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T18:24:20+00:00",
+  "guncelleme": "2027-01-01T21:33:29+00:00",
   "hisseler": [
     {
       "Hisse": "TUPRS",
@@ -282,34 +282,6 @@
       "Risk/Odul": 2.0
     },
     {
-      "Hisse": "YKBNK",
-      "Fiyat": 34.66,
-      "Trend": "★★★★★ Çok Güçlü",
-      "TrendSkor": 100,
-      "Momentum": "★★★★ Güçlü",
-      "MomentumSkor": 85,
-      "Teknik": 91.0,
-      "Temel": 45,
-      "Risk": 100,
-      "AISkor": 79.0,
-      "Karar": "★★★ AL",
-      "RSI": 72.3,
-      "MACD": 0.69,
-      "ADX": 30.05,
-      "ATR": 0.65,
-      "EMA9": 33.95,
-      "EMA21": 33.14,
-      "SMA50": 32.18,
-      "SMA200": 35.07,
-      "FiltreGecti": false,
-      "Destek": 30.82,
-      "Direnc": 35.06,
-      "Stop": 33.37,
-      "Hedef1": 35.95,
-      "Hedef": 37.25,
-      "Risk/Odul": 2.0
-    },
-    {
       "Hisse": "CWENE",
       "Fiyat": 16.02,
       "Trend": "★★★ Orta",
@@ -335,6 +307,34 @@
       "Stop": 14.8,
       "Hedef1": 17.24,
       "Hedef": 18.47,
+      "Risk/Odul": 2.0
+    },
+    {
+      "Hisse": "YKBNK",
+      "Fiyat": 34.66,
+      "Trend": "★★★★★ Çok Güçlü",
+      "TrendSkor": 100,
+      "Momentum": "★★★★ Güçlü",
+      "MomentumSkor": 85,
+      "Teknik": 86.0,
+      "Temel": 45,
+      "Risk": 100,
+      "AISkor": 76.5,
+      "Karar": "★★★ AL",
+      "RSI": 72.3,
+      "MACD": 0.69,
+      "ADX": 30.05,
+      "ATR": 0.65,
+      "EMA9": 33.95,
+      "EMA21": 33.14,
+      "SMA50": 32.18,
+      "SMA200": 35.07,
+      "FiltreGecti": false,
+      "Destek": 30.82,
+      "Direnc": 35.06,
+      "Stop": 33.37,
+      "Hedef1": 35.95,
+      "Hedef": 37.25,
       "Risk/Odul": 2.0
     },
     {
@@ -377,7 +377,7 @@
       "Risk": 90,
       "AISkor": 75.62,
       "Karar": "★★★ AL",
-      "RSI": 57.98,
+      "RSI": 57.99,
       "MACD": -0.12,
       "ADX": 23.54,
       "ATR": 0.64,
@@ -390,7 +390,7 @@
       "Direnc": 24.1,
       "Stop": 22.77,
       "Hedef1": 25.31,
-      "Hedef": 26.59,
+      "Hedef": 26.58,
       "Risk/Odul": 2.0
     },
     {
@@ -478,7 +478,7 @@
       "Risk/Odul": 2.0
     }
   ],
-  "onceki_guncelleme": "2027-01-01T15:15:50+00:00",
+  "onceki_guncelleme": "2027-01-01T18:24:20+00:00",
   "onceki_hisseler": [
     {
       "Hisse": "TUPRS",
